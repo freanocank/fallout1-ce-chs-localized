@@ -1,7 +1,6 @@
-# Fallout 1 中文本地化 / Fallout 1 Chinese Localization
+# Fallout 1 Chinese Localization
 
 English | [中文](README_ZH.md)
-
 
 ## Overview
 

@@ -1,7 +1,6 @@
-# Fallout 1 中文本地化 / Fallout 1 Chinese Localization
+# Fallout 1 中文本地化
 
 [English](README.md) | 中文
-
 
 > 本仓库是《辐射1》的完整中文汉化补丁，基于 [yurikaka/fallout1-ce-chs](https://github.com/yurikaka/fallout1-ce-chs) 的中文渲染引擎。
 
@@ -44,7 +43,7 @@ localization_tools/     ← 翻译工具
 | iOS | [fallout-ce-ios.ipa](https://github.com/yurikaka/fallout1-ce-chs/releases) |
 | Linux | [fallout-ce-linux-x64.tar.gz](https://github.com/yurikaka/fallout1-ce-chs/releases) |
 
-Release 页面：[yurikaka/fallout1-ce-chs/releases](https://github.com/yurikaka/fallout1-ce-chs/releases)
+发布页面：[Fallout CE 中文版发布页](https://github.com/yurikaka/fallout1-ce-chs/releases)
 
 ### 下载完整中文版游戏包
 
