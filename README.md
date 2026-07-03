@@ -1,6 +1,6 @@
 # Fallout 1 中文本地化 / Fallout 1 Chinese Localization
 
-[中文](README_ZH.md) | English
+English | [中文](README_ZH.md)
 
 
 ## Overview
@@ -27,27 +27,27 @@
 
 ## Command and Configuration Reference
 
-The following code blocks are preserved from the primary README. Commands, paths, and configuration keys are not translated; adjust them for the actual environment.
+The following code blocks keep commands, paths, filenames, and configuration keys literal; explanatory comments are translated for the English README.
 
 ```
 localization/
-  ├── GBK/              ← GBK 编码汉化文件（✅ 推荐使用）
-  │   ├── CUTS/         ← 过场字幕
-  │   ├── DIALOG/       ← NPC 对话
-  │   ├── GAME/         ← 系统消息
+  ├── GBK/              ← GBK-encoded Chinese localization files (recommended)
+  │   ├── CUTS/         ← cutscene subtitles
+  │   ├── DIALOG/       ← NPC dialogue
+  │   ├── GAME/         ← system messages
   │   ├── CREDITS.TXT
   │   └── QUOTES.TXT
-  ├── UTF-8/            ← UTF-8 编码汉化文件（⚠️ 存在断行显示问题）
+  ├── UTF-8/            ← UTF-8-encoded Chinese localization files (line wrapping issues)
   │   ├── CUTS/
   │   ├── DIALOG/
   │   ├── GAME/
   │   ├── CREDITS.TXT
   │   └── QUOTES.TXT
-  └── ENGLISH_BACKUP/   ← 原始英文备份（用于对照或恢复）
+  └── ENGLISH_BACKUP/   ← original English backup for reference or restoration
 
-localization_tools/     ← 翻译工具
-  ├── translator.py     ← AI 批量翻译脚本
-  └── converter.py      ← UTF-8 转 GBK 编码转换
+localization_tools/     ← translation tools
+  ├── translator.py     ← AI batch translation script
+  └── converter.py      ← UTF-8 to GBK encoding converter
 ```
 
 ```ini
