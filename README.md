@@ -16,10 +16,6 @@ English | [中文](README_ZH.md)
 
  Place text files, run tools, and integrate with the target game/engine directories as described below.
 
-## Status
-
- This repository is maintained or used according to the current README notes.
-
 ## Notes
 
  Copyright, source, and upstream links are preserved in the original README.
@@ -55,7 +51,3 @@ SCR_WIDTH=1280
 SCR_HEIGHT=720
 WINDOWED=1
 ```
-
-## Detailed Technical Notes
-
-This README keeps the English version of the core documentation. Code blocks, paths, commands, and file-layout examples are kept literal so they can be copied and checked against the repository.
