@@ -1,43 +1,7 @@
 # Fallout 1 中文本地化 / Fallout 1 Chinese Localization
 
-<!-- bilingual-readme:start -->
+中文 | [English](README_EN.md)
 
-## 双语说明 / Bilingual Documentation
-
-> 本节提供整篇 README 的中英双语维护说明；下方保留原始详细说明、命令、路径和配置示例。
-> This section provides bilingual maintenance notes for the full README; the original detailed notes, commands, paths, and configuration examples are preserved below.
-
-### 中文
-
-**概览**：《辐射1》中文本地化补丁仓库，基于 fallout1-ce-chs 中文渲染引擎，包含 GBK/UTF-8 文本和相关工具。
-
-**主要能力**：
-- 保存完整中文汉化文本。
-- 包含编码转换和补丁相关工具。
-- 面向 Fallout CE 中文补丁维护。
-
-**使用方式**：按下方说明放置文本、运行工具并与目标游戏/引擎目录配合使用。
-
-**状态**：该仓库仍按当前 README 的说明维护或使用。
-
-**注意事项**：版权、来源和上游项目链接按原 README 保留。
-
-### English
-
-**Overview**: Fallout 1 Chinese localization patch repository based on the fallout1-ce-chs rendering engine, with GBK/UTF-8 text and tools.
-
-**Key capabilities**:
-- Stores complete Chinese localized text.
-- Includes encoding conversion and patch-related tools.
-- Targets maintenance of the Fallout CE Chinese patch.
-
-**Usage**: Place text files, run tools, and integrate with the target game/engine directories as described below.
-
-**Status**: This repository is maintained or used according to the current README notes.
-
-**Notes**: Copyright, source, and upstream links are preserved in the original README.
-
-<!-- bilingual-readme:end -->
 
 > 本仓库是《辐射1》的完整中文汉化补丁，基于 [yurikaka/fallout1-ce-chs](https://github.com/yurikaka/fallout1-ce-chs) 的中文渲染引擎。
 
