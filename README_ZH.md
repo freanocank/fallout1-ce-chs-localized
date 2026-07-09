@@ -2,143 +2,64 @@
 
 [English](README.md) | 中文
 
-> 本仓库是《辐射1》的完整中文汉化补丁，基于 [yurikaka/fallout1-ce-chs](https://github.com/yurikaka/fallout1-ce-chs) 的中文渲染引擎。
+本仓库是《辐射1》的中文本地化资源与维护工具集合，基于 [yurikaka/fallout1-ce-chs](https://github.com/yurikaka/fallout1-ce-chs) 的中文渲染引擎工作。
 
----
+本仓库和 release 包不包含 `master.dat`、`critter.dat` 或其他商业游戏数据文件。你需要自行拥有原版《辐射1》。
 
-## 仓库结构
-
-```
-localization/
-  ├── GBK/              ← GBK 编码汉化文件（✅ 推荐使用）
-  │   ├── CUTS/         ← 过场字幕
-  │   ├── DIALOG/       ← NPC 对话
-  │   ├── GAME/         ← 系统消息
-  │   ├── CREDITS.TXT
-  │   └── QUOTES.TXT
-  ├── UTF-8/            ← UTF-8 编码汉化文件（⚠️ 存在断行显示问题）
-  │   ├── CUTS/
-  │   ├── DIALOG/
-  │   ├── GAME/
-  │   ├── CREDITS.TXT
-  │   └── QUOTES.TXT
-  └── ENGLISH_BACKUP/   ← 原始英文备份（用于对照或恢复）
-
-localization_tools/     ← 翻译工具
-  ├── translator.py     ← AI 批量翻译脚本
-  └── converter.py      ← UTF-8 转 GBK 编码转换
-```
-
----
-
-## 安装与使用
-
-### 下载支持中文的 Fallout CE 引擎
-
-| 平台 | 下载 |
-|------|------|
-| Windows x64 | [fallout-ce-windows-x64.zip](https://github.com/yurikaka/fallout1-ce-chs/releases) |
-| Windows x86 | [fallout-ce-windows-x86.zip](https://github.com/yurikaka/fallout1-ce-chs/releases) |
-| Android | [fallout-ce-android.apk](https://github.com/yurikaka/fallout1-ce-chs/releases) |
-| iOS | [fallout-ce-ios.ipa](https://github.com/yurikaka/fallout1-ce-chs/releases) |
-| Linux | [fallout-ce-linux-x64.tar.gz](https://github.com/yurikaka/fallout1-ce-chs/releases) |
-
-发布页面：[Fallout CE 中文版发布页](https://github.com/yurikaka/fallout1-ce-chs/releases)
-
-### 下载完整中文版游戏包
-
-> **Windows 用户直接下载下方 zip 即可，无需单独下载上方引擎。**
+## 下载
 
 | 内容 | 下载 |
 |------|------|
-| 完整中文版游戏包 | [fallout1-ce-chs-gbk.zip](https://github.com/tzwkb/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
+| Windows 中文运行包，不含商业游戏数据 | [fallout1-ce-chs-gbk.zip](https://github.com/tzwkb/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
 
-> 该压缩包为**开箱即用的完整中文版游戏包**，包含：
-> - 编译好的 Fallout CE 引擎（支持中文显示，`fallout-ce.exe`）
-> - 中文字体（`fonts/chs/`）
-> - 已部署的 GBK 汉化文本（`DATA/TEXT/ENGLISH/`）← 对应仓库 `localization/GBK/`
-> - 游戏配置文件
->
-> 只需放入原版游戏的 `master.dat` 和 `critter.dat` 即可运行。
+Windows 用户可以直接使用上方 release 包，并自行加入原版游戏数据。其他平台请参考 [安装说明](docs/INSTALL.md)。
 
-### 各平台安装步骤
+## 快速开始
 
-#### Windows（推荐）
+1. 下载并解压 `fallout1-ce-chs-gbk.zip`
+2. 将原版游戏的 `master.dat` 和 `critter.dat` 复制到解压目录
+3. 运行 `fallout-ce.exe`
 
-上方 release 中的 zip 为**开箱即用的完整中文版游戏包**（仅 Windows）。
+压缩包内已经包含中文显示所需的引擎、字体配置和 GBK 汉化文本。
 
-1. 拥有原版《辐射1》（需 `master.dat` 和 `critter.dat`）
-2. 下载 zip 并解压
-3. 将原版 `master.dat` 和 `critter.dat` 复制到解压目录
-4. 运行 `fallout-ce.exe`
+## 仓库结构
 
-> `fonts/chs/font.ini` 中 `encoding=GBK` 已默认配置。
-
-#### macOS / Linux / Android / iOS
-
-上方 zip **仅含 Windows 版引擎**。其他平台需：
-
-1. 从 [yurikaka/fallout1-ce-chs/releases](https://github.com/yurikaka/fallout1-ce-chs/releases) 下载对应平台的引擎（`.app` / Linux 二进制 / `.apk` / `.ipa`）
-2. 按 [原版安装指南](https://github.com/alexbatalov/fallout1-ce) 准备游戏资源（`master.dat`、`critter.dat`、`data`）
-3. 获取汉化文件和字体：
-   - 下载上方 zip，提取其中的 `DATA/TEXT/ENGLISH/`（汉化文件）和 `fonts/chs/`（字体）
-   - 覆盖到对应平台的游戏目录
-   - 或直接从仓库 `localization/GBK/` 下载文件手动部署
-4. 确认 `fonts/chs/font.ini` 中 `encoding=GBK`
-5. 运行游戏
-
-**注意**：UTF-8 编码也能运行，但会导致对话框断行显示异常。**建议使用 GBK 编码版本。**
-
----
-
-## Configuration
-
-主配置文件为 `fallout.cfg`。根据你的游戏发行版本，`master.dat`、`critter.dat` 和 `data` 文件夹的文件名可能是全小写或全大写。你可以修改 `master_dat`、`critter_dat`、`master_patches` 和 `critter_patches` 设置以匹配你的文件名，或者将文件重命名为与 `fallout.cfg` 中的条目一致。
-
-`sound` 文件夹（内含 `music` 文件夹）可能位于 `data` 文件夹内，也可能直接在 Fallout 根目录下。修改 `music_path1` 以匹配你的目录结构，通常为 `data/sound/music/` 或 `sound/music/`。音乐文件本身（`ACM` 扩展名）应保持大写，不受 `sound` 和 `music` 文件夹大小写影响。
-
-第二个配置文件是 `f1_res.ini`，用于修改游戏窗口大小和全屏模式：
-
-```ini
-[MAIN]
-SCR_WIDTH=1280
-SCR_HEIGHT=720
-WINDOWED=1
+```text
+localization/          汉化文本资源
+localization_tools/    翻译与编码转换工具
+scripts/               仓库健康检查和维护脚本
+src/                   Fallout CE 引擎源码
+os/                    Android、iOS、macOS、Windows 工程文件
+third_party/           第三方依赖封装
+docs/                  安装、构建、发布、版权和维护说明
 ```
 
-推荐设置：
-- **桌面端**：使用任意你觉得合适的分辨率。
-- **平板**：设置为设备的逻辑分辨率，例如 iPad Pro 11 的像素分辨率为 1668x2388，但逻辑分辨率为 834x1194。
-- **手机**：将高度设为 480，根据屏幕宽高比计算宽度，例如三星 S21 为 20:9，宽度应为 480 * 20 / 9 = 1067。
+## 文档
 
-目前这些设置需要手动修改，未来会提供游戏内界面配置。
+- [安装说明](docs/INSTALL.md)
+- [汉化资源说明](docs/LOCALIZATION.md)
+- [工具说明](docs/TOOLS.md)
+- [构建说明](docs/BUILD.md)
+- [发布说明](docs/RELEASE.md)
+- [版权与来源说明](docs/LEGAL.md)
 
----
+## 维护检查
 
-## Contributing
+```bash
+pip install -r requirements.txt
+python3 scripts/check_repo_health.py
+```
 
-当前目标：
+该检查只覆盖仓库工程卫生、脚本语法和基础编码有效性，不比较 GBK/UTF-8 汉化文本差异。
 
-- **更新到 v1.2**：本项目基于 1997 年 11 月发布的 Reference Edition（v1.1）。1998 年 3 月发布的 v1.2 至少包含了重要的多语言支持。
-- **反向移植 Fallout 2 功能**：Fallout 2（含部分 Sfall 扩展）为原版引擎添加了许多优秀的改进和生活质量增强，其中很多值得反向移植到 Fallout 1。请记住这是另一款游戏，玩法平衡略有不同（而平衡本身就是一件很微妙的事）。
+## 汉化资源来源
 
-如果你有建议或功能请求，请提交 Issue。
+GBK 汉化文本整理自网络公开流传资源。原始作者信息在流传过程中已经缺失，本项目不主张对原始译文拥有排他性权利。
 
----
-
-## 技术栈
-
-- **翻译**：AI 辅助（`translator.py`）
-- **编码转换**：iconv + `converter.py`（UTF-8 → GBK）
-- **引擎**：Fallout CE（C++17，中文字体渲染修复）
-- **字体渲染**：FreeType 2.0
-
----
+如果你是相关翻译内容的原作者或权利人，欢迎通过项目主页当前开放的反馈渠道联系维护者，以便补充署名、修正来源说明、移除相关内容，或讨论更合适的授权和分发方式。
 
 ## License
 
-引擎源码遵循 [Sustainable Use License](LICENSE.md)。
-
-- **游戏**：© Interplay Productions / Bethesda Softworks
-- **翻译**：原创作品，仅供教育用途
-- **要求**：拥有原版游戏
+- 引擎源码遵循 [Sustainable Use License](LICENSE.md)
+- 《辐射1》及其商业游戏数据版权归 Interplay Productions / Bethesda Softworks 等权利方所有
+- 本项目要求用户自行拥有原版游戏数据文件

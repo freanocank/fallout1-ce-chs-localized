@@ -2,89 +2,64 @@
 
 English | [中文](README_ZH.md)
 
-## Overview
+Fallout 1 Chinese localization resources and maintenance tools, based on the Chinese rendering work in [yurikaka/fallout1-ce-chs](https://github.com/yurikaka/fallout1-ce-chs).
 
- Fallout 1 Chinese localization patch repository based on the fallout1-ce-chs rendering engine, with GBK/UTF-8 text and tools.
+This repository and its release packages do not include `master.dat`, `critter.dat`, or other commercial game data. You need to own an original copy of Fallout 1.
 
-## Key Capabilities
+## Download
 
-- Stores complete Chinese localized text.
-- Includes encoding conversion and patch-related tools.
-- Targets maintenance of the Fallout CE Chinese patch.
+| Item | Link |
+|------|------|
+| Windows Chinese runtime package, without commercial game data | [fallout1-ce-chs-gbk.zip](https://github.com/tzwkb/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
 
-## Usage
+Windows users can use the release package directly after adding their own original game data. Other platforms should follow [docs/INSTALL.md](docs/INSTALL.md).
 
- Place text files, run tools, and integrate with the target game/engine directories as described below.
+## Quick Start
 
-## Notes
+1. Download and extract `fallout1-ce-chs-gbk.zip`.
+2. Copy `master.dat` and `critter.dat` from your original Fallout 1 copy into the extracted directory.
+3. Run `fallout-ce.exe`.
 
- Copyright, source, and upstream links are preserved in the original README.
+The package includes the Chinese-enabled engine, font configuration, and deployed GBK localization text.
 
-## Command and Configuration Reference
+## Repository Layout
 
-The following code blocks keep commands, paths, filenames, and configuration keys literal; explanatory comments are translated for the English README.
-
-```
-localization/
-  ├── GBK/              ← GBK-encoded Chinese localization files (recommended)
-  │   ├── CUTS/         ← cutscene subtitles
-  │   ├── DIALOG/       ← NPC dialogue
-  │   ├── GAME/         ← system messages
-  │   ├── CREDITS.TXT
-  │   └── QUOTES.TXT
-  ├── UTF-8/            ← UTF-8-encoded Chinese localization files (line wrapping issues)
-  │   ├── CUTS/
-  │   ├── DIALOG/
-  │   ├── GAME/
-  │   ├── CREDITS.TXT
-  │   └── QUOTES.TXT
-  └── ENGLISH_BACKUP/   ← original English backup for reference or restoration
-
-localization_tools/     ← translation tools
-  ├── translator.py     ← AI batch translation script
-  └── converter.py      ← UTF-8 to GBK encoding converter
+```text
+localization/          Chinese localization resources
+localization_tools/    Translation and encoding conversion tools
+scripts/               Repository health checks and maintenance scripts
+src/                   Fallout CE engine source
+os/                    Android, iOS, macOS, and Windows project files
+third_party/           Third-party dependency wrappers
+docs/                  Installation, build, release, legal, and maintenance notes
 ```
 
-```ini
-[MAIN]
-SCR_WIDTH=1280
-SCR_HEIGHT=720
-WINDOWED=1
+## Documentation
+
+- [Installation](docs/INSTALL.md)
+- [Localization resources](docs/LOCALIZATION.md)
+- [Tools](docs/TOOLS.md)
+- [Build notes](docs/BUILD.md)
+- [Release notes](docs/RELEASE.md)
+- [Legal and source notes](docs/LEGAL.md)
+
+## Maintenance Check
+
+```bash
+pip install -r requirements.txt
+python3 scripts/check_repo_health.py
 ```
 
-## Installation and Use
+The check covers repository hygiene, Python syntax, and basic encoding validity. It does not compare GBK and UTF-8 localization text differences.
 
-### Chinese-enabled Fallout CE engine
+## Localization Source
 
-Use the platform-specific engine builds from the upstream `fallout1-ce-chs` release page when you are not using the bundled Windows package. Windows x64/x86, Android, iOS, and Linux builds are listed there.
+The GBK Chinese localization text was collected from publicly circulating network resources. Original author attribution appears to have been lost during redistribution. This project does not claim exclusive rights over the original translated text.
 
-### Complete Windows Chinese package
+If you are an original translator or rights holder, please contact the maintainer through the currently available project channels so attribution, source notes, removal requests, or a better distribution arrangement can be handled.
 
-The repository release provides `fallout1-ce-chs-gbk.zip`, a ready-to-run Windows package that includes the Chinese-enabled Fallout CE executable, Chinese fonts, deployed GBK localization files, and configuration files. You still need the original game assets: `master.dat` and `critter.dat`.
+## License and Rights
 
-### Windows steps
-
-1. Prepare a legitimate Fallout 1 copy with `master.dat` and `critter.dat`.
-2. Download and extract the Windows package.
-3. Copy `master.dat` and `critter.dat` into the extracted directory.
-4. Run `fallout-ce.exe`.
-
-### macOS, Linux, Android, and iOS
-
-1. Download the matching engine build from the upstream release page.
-2. Prepare the original game resources according to the Fallout CE instructions.
-3. Copy `DATA/TEXT/ENGLISH/` and `fonts/chs/` from the Windows package, or deploy files manually from `localization/GBK/`.
-4. Ensure `fonts/chs/font.ini` uses `encoding=GBK`.
-5. Start the game.
-
-GBK is recommended. UTF-8 can run, but dialogue line wrapping is known to display incorrectly.
-
-## Configuration
-
-`fallout.cfg` controls asset paths such as `master_dat`, `critter_dat`, `master_patches`, and `critter_patches`. Adjust these values if your distribution uses different file-case conventions.
-
-`f1_res.ini` controls resolution and window mode. Desktop users can choose any suitable resolution; tablet and phone users should use logical device resolution or calculate width from the target aspect ratio.
-
-## Contributing
-
-Current upstream goals include updating the base to v1.2 and backporting useful Fallout 2 / Sfall quality-of-life improvements where they fit Fallout 1.
+- Engine source: [Sustainable Use License](LICENSE.md)
+- Fallout 1 and commercial game data: Interplay Productions / Bethesda Softworks and other rights holders
+- Users must provide their own original game data files

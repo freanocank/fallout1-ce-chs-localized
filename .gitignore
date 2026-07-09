@@ -320,6 +320,14 @@ paket-files/
 __pycache__/
 *.pyc
 
+# Python environments and localization tool outputs
+.venv/
+venv/
+translator_config.json
+unified_translation_progress.pkl
+fallout_translator.log
+ENGLISH_UTF8_BACKUP/
+
 # Cake - Uncomment if you are using it
 # tools/**
 # !tools/packages.config
