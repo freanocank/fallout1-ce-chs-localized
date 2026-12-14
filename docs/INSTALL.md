@@ -2,9 +2,9 @@
 
 ## Windows
 
-推荐使用 release 中的 Windows 中文运行包：
+下载 v1.0.0 的 Windows 中文运行包。发布页上的 `Source code` 是源码压缩包，不能直接启动游戏。
 
-[fallout1-ce-chs-gbk.zip](https://github.com/tzwkb/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip)
+[fallout1-ce-chs-gbk.zip](https://github.com/freanocank/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip)
 
 步骤：
 

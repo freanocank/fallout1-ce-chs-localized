@@ -10,7 +10,7 @@ This repository and its release packages do not include `master.dat`, `critter.d
 
 | Item | Link |
 |------|------|
-| Windows Chinese runtime package, without commercial game data | [fallout1-ce-chs-gbk.zip](https://github.com/tzwkb/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
+| Windows runtime v1.0.0 · bring your own game data | [fallout1-ce-chs-gbk.zip](https://github.com/freanocank/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
 
 Windows users can use the release package directly after adding their own original game data. Other platforms should follow [docs/INSTALL.md](docs/INSTALL.md).
 

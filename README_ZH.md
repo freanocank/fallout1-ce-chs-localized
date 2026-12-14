@@ -10,7 +10,7 @@
 
 | 内容 | 下载 |
 |------|------|
-| Windows 中文运行包，不含商业游戏数据 | [fallout1-ce-chs-gbk.zip](https://github.com/tzwkb/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
+| Windows 中文运行包 v1.0.0，需自备原版游戏数据 | [fallout1-ce-chs-gbk.zip](https://github.com/freanocank/fallout1-ce-chs-localized/releases/download/v1.0.0/fallout1-ce-chs-gbk.zip) |
 
 Windows 用户可以直接使用上方 release 包，并自行加入原版游戏数据。其他平台请参考 [安装说明](docs/INSTALL.md)。
 
